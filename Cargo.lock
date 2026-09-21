@@ -1176,6 +1176,7 @@ version = "0.1.158"
 dependencies = [
  "encoding_rs",
  "enumflags2",
+ "libc",
  "llama-cpp-sys-2",
  "llguidance",
  "thiserror",
